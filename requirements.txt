@@ -1,6 +1,12 @@
 # Uncomment to enable Azure Monitor OpenTelemetry
 # Ref: aka.ms/functions-azure-monitor-python
 # azure-monitor-opentelemetry
-azure-functions
+streamlit
+pandas
+opencv-python-headless
+matplotlib
+seaborn
+scikit-learn
+azure-storage-blob
 Pillow
-requests
+plotly
