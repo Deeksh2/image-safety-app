@@ -21,7 +21,7 @@ OUTPUT_DIR = "outputs"
 os.makedirs(OUTPUT_DIR, exist_ok=True)
 
 # --- Azure Configuration ---
-AZURE_CONN_STR = st.secrets["AZURE_CONN_STR"]"
+AZURE_CONN_STR = st.secrets["AZURE_CONN_STR"]
 CONTAINER_NAME = "reports"
 
 # ==========================================
